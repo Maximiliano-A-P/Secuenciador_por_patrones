@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "HiY91ym068s=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\maxim\\OneDrive\\Desktop\\Herramientas\\secuenciador_por_patrones_v0_7\\native-host\\PatternSequencer.NativeHost.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\maxim\\.nuget\\packages\\microsoft.net.illink.tasks\\10.0.16\\microsoft.net.illink.tasks.10.0.16.nupkg.sha512",
+    "C:\\Users\\maxim\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\10.0.16\\microsoft.netcore.app.runtime.win-x64.10.0.16.nupkg.sha512",
+    "C:\\Users\\maxim\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\10.0.16\\microsoft.windowsdesktop.app.runtime.win-x64.10.0.16.nupkg.sha512",
+    "C:\\Users\\maxim\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\10.0.16\\microsoft.aspnetcore.app.runtime.win-x64.10.0.16.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,9 @@
+requiere: 
+https://dotnet.microsoft.com/es-es/download/dotnet/10.0
+
+
+Abrí PowerShell dentro de la carpeta native-host:
+
+powershell -ExecutionPolicy Bypass -File .\install_host.ps1
+
+

@@ -1,0 +1,14 @@
+{
+  "patterns": [
+    {
+      "id": "patron-a",
+      "name": "Patrón A",
+      "file": "patterns/patron-a.json"
+    },
+    {
+      "id": "patron-b",
+      "name": "Patrón B",
+      "file": "patterns/patron-b.json"
+    }
+  ]
+}

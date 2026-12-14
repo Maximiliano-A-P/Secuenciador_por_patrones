@@ -1,0 +1,80 @@
+{
+  "id": "patron-b",
+  "name": "Patrón B",
+  "actions": [
+    {
+      "type": "mouse",
+      "button": "right",
+      "delayAfterMs": 1000
+    },
+    {
+      "type": "key",
+      "key": "ArrowDown",
+      "delayAfterMs": 100
+    },
+    {
+      "type": "key",
+      "key": "ArrowDown",
+      "delayAfterMs": 100
+    },
+    {
+      "type": "key",
+      "key": "ArrowDown",
+      "delayAfterMs": 100
+    },
+    {
+      "type": "key",
+      "key": "ArrowDown",
+      "delayAfterMs": 100
+    },
+    {
+      "type": "key",
+      "key": "ArrowDown",
+      "delayAfterMs": 100
+    },
+    {
+      "type": "key",
+      "key": "ArrowDown",
+      "delayAfterMs": 100
+    },
+    {
+      "type": "key",
+      "key": "ArrowDown",
+      "delayAfterMs": 100
+    },
+    {
+      "type": "key",
+      "key": "ArrowDown",
+      "delayAfterMs": 100
+    },
+    {
+      "type": "key",
+      "key": "ArrowDown",
+      "delayAfterMs": 100
+    },
+    {
+      "type": "key",
+      "key": "ArrowDown",
+      "delayAfterMs": 100
+    },
+    {
+      "type": "wait",
+      "durationMs": 1000
+    },
+    {
+      "type": "key",
+      "key": "Enter",
+      "delayAfterMs": 1500
+    },
+    {
+      "type": "key",
+      "key": "Enter",
+      "delayAfterMs": 1500
+    },
+    {
+      "type": "key",
+      "key": "ArrowRight",
+      "delayAfterMs": 1000
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Secuenciador por patrones",
+  "version": "0.7.0",
+  "description": "Ejecuta secuencias de teclado y mouse definidas por patrones locales.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAq28EuIXuAAmtxN2+WTHiUPfnAn4X7tbRN4XSMpSvoNKap2XPl4adSjPjTZLiXCEIkf4NH4/zwwMOHQTnHs50EnyaJZy2FgW40imehD+bCdTonWjvCmo6wDn82WTmkKRkMTPa4PmP8TP7L7ZK6/XaHcEAhHnLxcvKPvhiJDtoGguJvq88vJ/STscx3BTqGmbs6nYqsQjRgSV0D560n+cZqFEqN3Y06GOj3WoZZAWpeEiOdQ1mMEYK4eJ5k0Ur7Wolu/FidQtXBkbhww3ZsgBFXnXbjCaqK7RoPQ5QJ2x5/z78RF1Pp9kipr7fUmYowA5Hwv39MQ4RtmZ6v0F++mtLwQIDAQAB",
+  "permissions": [
+    "nativeMessaging"
+  ],
+  "background": {
+    "service_worker": "service-worker.js"
+  },
+  "action": {
+    "default_title": "Secuenciador por patrones"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ]
+}

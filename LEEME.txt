@@ -1,0 +1,20 @@
+SECUENCIADOR POR PATRONES — versión 0.7.0
+
+USO
+1. Abrí una página web http o https.
+2. Colocá el puntero donde debe realizarse el clic derecho.
+3. Pulsá Ctrl + Shift + F10.
+4. Elegí Patrón A o Patrón B y la cantidad de repeticiones.
+5. Pulsá Enter para ejecutar.
+6. Pulsá Escape para cancelar.
+
+FORMATO DE ACCIONES
+- Tecla: { "type": "key", "key": "ArrowDown", "delayAfterMs": 100 }
+- Clic derecho: { "type": "mouse", "button": "right", "delayAfterMs": 1000 }
+- Espera independiente: { "type": "wait", "durationMs": 1000 }
+
+IMPORTANTE
+- El clic no utiliza coordenadas guardadas: Windows lo envía en la posición actual del puntero al ejecutar la acción.
+- Las teclas se envían a la ventana que tenga el foco.
+- La extensión funciona en páginas web http/https.
+- El componente local requiere el SDK de .NET 10 para instalarse por primera vez.

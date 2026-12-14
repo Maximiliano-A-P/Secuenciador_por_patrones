@@ -1,0 +1,2 @@
+C:\Users\maxim\AppData\Local\SecuenciadorPatronesNativeHost\PatternSequencer.NativeHost.pdb
+C:\Users\maxim\AppData\Local\SecuenciadorPatronesNativeHost\PatternSequencer.NativeHost.exe
